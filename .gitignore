@@ -1,0 +1,15 @@
+# Ignore large raw dataset files 
+data/*.csv
+!data/HDFS.log_templates.csv
+data/*.npz
+data/*.npy
+data/*.zip
+data/*.log
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
