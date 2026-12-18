@@ -13,3 +13,27 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+
+<------>
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+
+# Large datasets
+*.log
+*.npz
+*.zip
+
+# Temporary files
+*.tmp
+.DS_Store
+
+# Sensitive credentials
+.env
+*.pem
+
