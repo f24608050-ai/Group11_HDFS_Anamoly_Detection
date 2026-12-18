@@ -94,110 +94,63 @@ Group11_HDFS_Anamoly_Detection/
 └── .gitignore
 
 ```
+## Requirements
+- Python 3
+- Google Colab or Jupyter Notebook
+- `pandas`
+- `numpy`
+- `scikit-learn`
+- `matplotlib`
+- `seaborn`
+- `joblib`
 
-##Requirements
-```text
-Python 3
+## Installation
 
-Google Colab or Jupyter Notebook
-
-pandas
-
-numpy
-
-scikit-learn
-
-matplotlib
-
-seaborn
-
-joblib
-
-Installation
-
-```
-##Clone the repository:
-```text
-git clone https://github.com/heroxzain/Group11_HDFS_Anamoly_Detection.git
+### Clone the repository:
+```bash
+git clone [https://github.com/heroxzain/Group11_HDFS_Anamoly_Detection.git](https://github.com/heroxzain/Group11_HDFS_Anamoly_Detection.git)
 cd Group11_HDFS_Anamoly_Detection
-```
-##Install dependencies:
-```text
-pip install -r requirements.txt
-```
-##How to Run
-```text
-Open assignment-4/notebooks/HDFS_Anomaly_Detection_A4.ipynb in Google Colab.
 
-Upload the required HDFS dataset files.
+## How to Run
+1. Open `assignment-4/notebooks/HDFS_Anomaly_Detection_A4.ipynb` in Google Colab.
+2. Upload the required HDFS dataset files.
+3. Check the dataset paths in the notebook.
+4. Run the notebook cells from beginning to end.
+5. Review the generated evaluation tables and figures.
 
-Check the dataset paths in the notebook.
-
-Run the notebook cells from beginning to end.
-
-Review the generated evaluation tables and figures.
-```
-##Data Preparation
-```text
+## Data Preparation
 The project performs:
+- Missing-value and duplicate checks.
+- Label consistency verification.
+- Exclusion of the leakage-related `Type` column.
+- Feature engineering using five additional statistical features.
+- Training, validation, and test splitting.
 
-Missing-value and duplicate checks.
-
-Label consistency verification.
-
-Exclusion of the leakage-related Type column.
-
-Feature engineering using five additional statistical features.
-
-Training, validation, and test splitting.
-```
-##Machine Learning Models
-```text
+## Machine Learning Models
 The following models are evaluated:
+- Majority Class Classifier
+- Logistic Regression
+- Random Forest
 
-Majority Class Classifier
+A fixed random seed of `42` is used for reproducibility.
 
-Logistic Regression
+## Evaluation Metrics
+The models are evaluated using:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- PR-AUC
+- False Positive Rate
+- Training and inference time
 
-Random Forest
+## Expected Outputs
+- `HDFS_Model_Comparison.csv`
+- `HDFS_Feature_Importance.csv`
+- `HDFS_Error_Analysis.csv`
 
-A fixed random seed of 42 is used for reproducibility.
-
-Evaluation Metrics
-```
-##The models are evaluated using:
-
-Accuracy
-
-Precision
-
-Recall
-
-F1-score
-
-PR-AUC
-
-False Positive Rate
-
-Training and inference time
-
-##Expected Outputs
-
-
-HDFS_Model_Comparison.csv
-
-HDFS_Feature_Importance.csv
-
-HDFS_Error_Analysis.csv
-
-
-
-##Reproducibility
-
+## Reproducibility
 The notebook uses a fixed random seed and documented dependencies. Model selection and threshold tuning use validation data, while the test dataset is reserved for final evaluation.
-
-
-
 
  ##References
 1. Breiman, L. (2001). Random forests. Machine Learning, 45, 5–32. https://doi.org/10.1023/A:1010933404324
