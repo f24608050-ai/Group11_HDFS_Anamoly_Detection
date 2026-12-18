@@ -94,6 +94,111 @@ Group11_HDFS_Anamoly_Detection/
 └── .gitignore
 
 ```
+
+##Requirements
+```text
+Python 3
+
+Google Colab or Jupyter Notebook
+
+pandas
+
+numpy
+
+scikit-learn
+
+matplotlib
+
+seaborn
+
+joblib
+
+Installation
+
+```
+##Clone the repository:
+```text
+git clone https://github.com/heroxzain/Group11_HDFS_Anamoly_Detection.git
+cd Group11_HDFS_Anamoly_Detection
+```
+##Install dependencies:
+```text
+pip install -r requirements.txt
+```
+##How to Run
+```text
+Open assignment-4/notebooks/HDFS_Anomaly_Detection_A4.ipynb in Google Colab.
+
+Upload the required HDFS dataset files.
+
+Check the dataset paths in the notebook.
+
+Run the notebook cells from beginning to end.
+
+Review the generated evaluation tables and figures.
+```
+##Data Preparation
+```text
+The project performs:
+
+Missing-value and duplicate checks.
+
+Label consistency verification.
+
+Exclusion of the leakage-related Type column.
+
+Feature engineering using five additional statistical features.
+
+Training, validation, and test splitting.
+```
+##Machine Learning Models
+```text
+The following models are evaluated:
+
+Majority Class Classifier
+
+Logistic Regression
+
+Random Forest
+
+A fixed random seed of 42 is used for reproducibility.
+
+Evaluation Metrics
+```
+##The models are evaluated using:
+
+Accuracy
+
+Precision
+
+Recall
+
+F1-score
+
+PR-AUC
+
+False Positive Rate
+
+Training and inference time
+
+##Expected Outputs
+
+
+HDFS_Model_Comparison.csv
+
+HDFS_Feature_Importance.csv
+
+HDFS_Error_Analysis.csv
+
+
+
+##Reproducibility
+
+The notebook uses a fixed random seed and documented dependencies. Model selection and threshold tuning use validation data, while the test dataset is reserved for final evaluation.
+
+
+
+
  ##References
 1. Breiman, L. (2001). Random forests. Machine Learning, 45, 5–32. https://doi.org/10.1023/A:1010933404324
 2. He, H., & Garcia, E. A. (2009). Learning from imbalanced data. IEEE Transactions on Knowledge and Data Engineering, 21(9), 1263–1284. https://doi.org/10.1109/TKDE.2008.239
