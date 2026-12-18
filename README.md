@@ -49,3 +49,54 @@ Distributed storage systems such as the Hadoop Distributed File System (HDFS) ge
 1. Xu, W., Huang, L., Fox, A., Patterson, D., & Jordan, M. I. (2009). *Detecting large-scale system problems by mining console logs*. SOSP 2009.
 2. Zhu, J., He, S., He, P., Liu, J., & Lyu, M. R. (2023). *Loghub: A Large Collection of System Log Datasets for AI-driven Log Analytics*. ISSRE 2023.
 3. He, S., Zhu, J., He, P., & Lyu, M. R. (2016). *Experience Report: System Log Analysis for Anomaly Detection*. ISSRE 2016 (Loglizer).
+
+
+# Assignment 4 – HDFS Log Anomaly Detection
+
+## Project Overview
+This project focuses on detecting abnormal HDFS block sessions using machine learning techniques. It uses the **HDFS_v1** dataset from **LogHub**.
+
+The project compares three classification approaches:
+1. Majority Class Classifier (Baseline)
+2. Logistic Regression
+3. Random Forest
+
+The objective is to identify anomalous HDFS sessions while considering the imbalance between normal and anomalous records.
+
+## Dataset Information
+The primary input files are:
+- `Event_occurrence_matrix.csv`
+- `anomaly_label.csv`
+
+### Dataset Summary
+- **Total block sessions:** 575,061
+- **Normal sessions:** 558,223
+- **Anomalous sessions:** 16,838
+- **Event features:** E1–E29
+
+> **Note:** The dataset files must be obtained separately and placed in the notebook's expected data directory. Do not assume they are included in this repository.
+
+## Project Structure
+```text
+Group11_HDFS_Anamoly_Detection/
+├── assignment-4/
+│   ├── notebooks/
+│   │   └── HDFS_Anomaly_Detection_A4.ipynb
+│   ├── results/
+│   │   ├── HDFS_Model_Comparison.csv
+│   │   ├── HDFS_Feature_Importance.csv
+│   │   ├── HDFS_Error_Analysis.csv
+│   │   └── figures/
+│   └── report/
+│       └── Assignment_4_Report.pdf
+├── README.md
+├── requirements.txt
+└── .gitignore
+
+ ##References
+1. Breiman, L. (2001). Random forests. Machine Learning, 45, 5–32. https://doi.org/10.1023/A:1010933404324
+2. He, H., & Garcia, E. A. (2009). Learning from imbalanced data. IEEE Transactions on Knowledge and Data Engineering, 21(9), 1263–1284. https://doi.org/10.1109/TKDE.2008.239
+3. Saito, T., & Rehmsmeier, M. (2015). The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLOS ONE, 10(3), e0118432. https://doi.org/10.1371/journal.pone.0118432
+4. Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. Journal of Machine Learning Research, 12, 2825–2830. https://jmlr.org/papers/v12/pedregosa11a.html
+
+
